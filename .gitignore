@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*_env/
+
+# data, outputs and weights
+data/
+work_dirs/
+wandb/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.h5
+
+# logs
+*.out
+*.err
+*.log
+
+.DS_Store
+.idea/
+.vscode/
