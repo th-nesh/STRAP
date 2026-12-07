@@ -25,7 +25,7 @@ Existing image-to-video adapters insert the same temporal adapter into every lay
 | DINOv2-B/14 | 6 (derived from VideoMAE-B) | layers 1-6 spatial, 7-12 temporal (6S/6T) |
 | CLIP-ViT-B/16 | 4 (derived from ViCLIP-B) | layers 1-4 spatial, 5-12 temporal (4S/8T) |
 
-The boundaries are the values reported in the paper and are stored as `strap_boundary` in [`configs/_base_/`](configs/_base_/). The code for the sensitivity analysis is not part of this release yet.
+The boundaries are the values reported in the paper and are stored as `strap_boundary` in [`configs/_base_/`](configs/_base_/).
 
 STRAP is combined with three temporal adapters, selected with `--adapter`:
 
